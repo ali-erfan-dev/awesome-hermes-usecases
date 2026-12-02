@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-82-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-83-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -45,7 +45,7 @@ Six entry points, from everyday automation to specialist tools. These are featur
 
 - [Hosting & Model Providers](#hosting--model-providers) · 14
 - [Interfaces & Integrations](#interfaces--integrations) · 7
-- [Orchestration & Agent Memory](#orchestration--agent-memory) · 12
+- [Orchestration & Agent Memory](#orchestration--agent-memory) · 13
 - [Observability & Evaluation](#observability--evaluation) · 5
 
 **Formats:** **Local demo** includes a starter in this repo; **Plugin**, **Skill**, and **Project** link to an implementation; **Guide** provides a runbook or configuration; **Case study** describes a deployment that may include private components; **Walkthrough** includes planning examples.
@@ -202,6 +202,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [YantrikDB memory via MCP](usecases/yantrikdb-memory-mcp.md) | Persistent cognitive memory with vector, graph, temporal, and contradiction-aware retrieval. | Project |
 | [Hermes Memory OS](usecases/hermes-memory-os.md) | Layered session search, trusted facts, hybrid retrieval, extraction, and a self-curating wiki. | Project |
 | [Zouroboros executor bridge](usecases/zouroboros-swarm-bridge.md) | An archived adapter pattern for running Hermes inside a multi-agent orchestrator. | Project |
+| [Hermes Super Agent](usecases/hermes-super-agent.md) | Responsive chat turns, briefed background subagents, repeat-loop guards, and verified task delivery. | Plugin |
 
 [↑ Browse categories](#find-a-use-case)
 
