@@ -652,6 +652,14 @@
       "requires": "Working Hermes installation; Node.js/pnpm; bridge or successor monorepo setup."
     },
     {
+      "slug": "hermes-super-agent",
+      "title": "Hermes Super Agent",
+      "category": "Orchestration & Agent Memory",
+      "outcome": "Responsive chat turns, briefed background subagents, repeat-loop guards, and verified task delivery.",
+      "format": "Plugin",
+      "requires": "Hermes Agent with plugin hooks and subagent delegation; super-agent plugin; SQLite (Python stdlib)."
+    },
+    {
       "slug": "hermes-labyrinth-observability",
       "title": "Labyrinth observability",
       "category": "Observability & Evaluation",
