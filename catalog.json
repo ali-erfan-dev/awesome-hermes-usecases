@@ -328,7 +328,8 @@
       "category": "Knowledge & Research",
       "outcome": "YouTube transcripts with timestamps, video search, and channel and playlist browsing from a Hermes conversation.",
       "format": "Plugin",
-      "requires": "GetYouTubeTranscript plugin; API key set as YOUTUBE_TRANSCRIPT_API_KEY; account credits per request."
+      "requires": "GetYouTubeTranscript plugin; API key set as YOUTUBE_TRANSCRIPT_API_KEY; account credits per request.",
+      "validation": "Workflow not run inside Hermes for this submission. On 2026-12-02 the plugin's MCP endpoint answered tools/list with 16 tools, all marked read-only. Both cited repositories had 9 stars on 2026-12-02, below the 10-star verification threshold."
     },
     {
       "slug": "home-assistant-control",

@@ -8,7 +8,7 @@
 | **Outcome** | YouTube transcripts with timestamps, video search, and channel and playlist browsing from a Hermes conversation. |
 | **Requires** | GetYouTubeTranscript plugin; API key set as YOUTUBE_TRANSCRIPT_API_KEY; account credits per request. |
 | **Available** | Plugin |
-| **Validation** | Sources linked below; workflow not run during this submission. |
+| **Validation** | Workflow not run inside Hermes for this submission. On 2026-12-02 the plugin's MCP endpoint answered tools/list with 16 tools, all marked read-only. Both cited repositories had 9 stars on 2026-12-02, below the 10-star verification threshold. |
 <!-- catalog-summary:end -->
 
 **Class:** Ecosystem integration · **Confidence:** Medium · **Demo status:** Docs + runbook
