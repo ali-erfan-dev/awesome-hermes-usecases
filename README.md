@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-82-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-83-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -39,7 +39,7 @@ Six entry points, from everyday automation to specialist tools. These are featur
 - [Personal Productivity](#personal-productivity) · 7
 - [Knowledge & Research](#knowledge--research) · 3
 - [Home & Devices](#home--devices) · 3
-- [Infrastructure & Security](#infrastructure--security) · 5
+- [Infrastructure & Security](#infrastructure--security) · 6
 
 **Configure and extend Hermes**
 
@@ -146,6 +146,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Authorized testing with Kali](usecases/autonomous-penetration-testing.md) | A scoped security-assessment workflow with approval gates and structured reports. | Skill |
 | [OpenShell sandbox](usecases/hermes-openshell-sandbox.md) | Hermes tools operating within external network, filesystem, syscall, and inference policies. | Project |
 | [Stored-reply number masking](usecases/final-response-pii-redaction.md) | Selected SSN and card-number formats masked in stored final replies. | Plugin |
+| [Small-business Telegram agent (French guide)](usecases/french-small-business-telegram-agent.md) | An unattended Telegram agent with approvals, a guard plugin, and scheduled tasks. | Guide |
 
 [↑ Browse categories](#find-a-use-case)
 
