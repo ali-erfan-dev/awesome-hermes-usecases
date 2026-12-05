@@ -387,6 +387,15 @@
       "requires": "plugin-hook-example; Hermes lifecycle hooks. Raw CLI streaming can precede masking."
     },
     {
+      "slug": "french-small-business-telegram-agent",
+      "title": "Small-business Telegram agent (French guide)",
+      "category": "Infrastructure & Security",
+      "outcome": "An unattended Telegram agent with approvals, a guard plugin, and scheduled tasks.",
+      "format": "Guide",
+      "requires": "Telegram bot token and user allowlist; guard plugin from the guide; gateway running as a service.",
+      "validation": "Guide commands and examples checked against the official Hermes image by the guide's own CI; not run end to end here."
+    },
+    {
       "slug": "nous-portal-gateway",
       "title": "Nous Portal gateway",
       "category": "Hosting & Model Providers",
