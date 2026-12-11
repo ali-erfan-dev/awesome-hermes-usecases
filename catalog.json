@@ -556,6 +556,15 @@
       "requires": "mcp-serve plugin; external stdio MCP client; optional gateway and tool-provider configuration."
     },
     {
+      "slug": "floo-app-deployment",
+      "title": "Deploy apps with Floo via MCP",
+      "category": "Interfaces & Integrations",
+      "outcome": "Hermes builds and runs a production web app on Floo through its remote MCP server.",
+      "format": "Guide",
+      "requires": "Hermes with MCP support; Floo account and API key (or OAuth sign-in).",
+      "validation": "Guide composed from the official Hermes MCP docs and Floo MCP docs linked below; not run end to end for this entry."
+    },
+    {
       "slug": "browser-workflow-record-to-skill",
       "title": "Browser demonstration → skill",
       "category": "Orchestration & Agent Memory",
