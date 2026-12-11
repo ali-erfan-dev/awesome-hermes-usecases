@@ -5,7 +5,7 @@
 # Awesome Hermes Agent Use Cases
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Use Cases](https://img.shields.io/badge/usecases-82-blue?style=flat-square)
+![Use Cases](https://img.shields.io/badge/usecases-83-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/aliaihub/awesome-hermes-usecases?label=Last%20Update&style=flat-square)
 ![Stars](https://img.shields.io/github/stars/aliaihub/awesome-hermes-usecases?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
@@ -44,7 +44,7 @@ Six entry points, from everyday automation to specialist tools. These are featur
 **Configure and extend Hermes**
 
 - [Hosting & Model Providers](#hosting--model-providers) · 14
-- [Interfaces & Integrations](#interfaces--integrations) · 7
+- [Interfaces & Integrations](#interfaces--integrations) · 8
 - [Orchestration & Agent Memory](#orchestration--agent-memory) · 12
 - [Observability & Evaluation](#observability--evaluation) · 5
 
@@ -183,6 +183,7 @@ A format label describes what is available. It does not mean we ran or audited t
 | [Voice assistant workflows](usecases/voice-assistant.md) | CLI microphone conversations, messaging voice notes, and Discord voice interactions. | Guide |
 | [Continuous live voice](usecases/hermes-live-voice.md) | Interruptible voice sessions with durable background tasks and reconnect completion notices. | Plugin |
 | [Hermes MCP conversation bridge](usecases/hermes-mcp-conversation-bridge.md) | Conversation history, message events, gateway sending, and opt-in tools for MCP clients. | Plugin |
+| [Deploy apps with Floo via MCP](usecases/floo-app-deployment.md) | Hermes builds and runs a production web app on Floo through its remote MCP server. | Guide |
 
 [↑ Browse categories](#find-a-use-case)
 
